@@ -22,3 +22,6 @@ jobs:
           node-version: '22'
       - run: npm test
       - run: node src/cli.js --help
+      - run: node --check desktop/main.cjs
+      - run: node --check desktop/preload.cjs
+      - run: node --check desktop/renderer.js
