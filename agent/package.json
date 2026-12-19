@@ -1,0 +1,1 @@
+{"name":"started-agent","version":"0.1.0","private":true,"description":"Independent, local-first coding agent","type":"module","bin":{"started-agent":"src/cli.js"},"engines":{"node":">=22"},"scripts":{"test":"node --test","start":"node src/cli.js"},"license":"MIT"}
